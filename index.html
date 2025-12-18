@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Static Website on AWS</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #0f172a;
+      color: #e5e7eb;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+    }
+    .card {
+      background: #020617;
+      padding: 40px;
+      border-radius: 12px;
+      max-width: 700px;
+      text-align: center;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    }
+    h1 {
+      color: #38bdf8;
+      margin-bottom: 10px;
+    }
+    p {
+      line-height: 1.6;
+      margin: 10px 0;
+    }
+    .tech {
+      margin-top: 20px;
+      font-size: 14px;
+      color: #94a3b8;
+    }
+    .footer {
+      margin-top: 30px;
+      font-size: 13px;
+      color: #64748b;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Static Website on AWS</h1>
+    <p>
+      This website is hosted on <strong>Amazon S3</strong> and delivered globally using
+      <strong>Amazon CloudFront</strong>.
+    </p>
+    <p>
+      The architecture follows AWS best practices with a private S3 bucket,
+      secure access via CloudFront, and automatic HTTPS.
+    </p>
+
+    <div class="tech">
+      <strong>Tech Stack:</strong><br />
+      Amazon S3 · CloudFront · AWS IAM · CI/CD (CodePipeline)
+    </div>
+
+    <div class="footer">
+      🚀 Deployed using AWS Cloud & DevOps fundamentals
+    </div>
+  </div>
+</body>
+</html>
