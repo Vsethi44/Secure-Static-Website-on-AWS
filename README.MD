@@ -1,4 +1,5 @@
-Secure Static Website Hosting on AWS with CI/CD Automation
+# Secure Static Website Hosting on AWS with CI/CD Automation
+
 
 ## Project Overview
 
@@ -146,9 +147,10 @@ Some options such as SSL certificate configuration and OAC setup are not explici
 
 - Hands-on understanding of real-world Cloud & DevOps workflows
 
-
-👤 Author
+## Author
 
 Name: Vishawnath Sethi
+
 Role: Aspiring Cloud & DevOps Engineer
+
 Project Type: Hands-on Cloud & DevOps Project
