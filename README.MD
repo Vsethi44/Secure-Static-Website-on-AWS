@@ -1,4 +1,4 @@
-# Secure Static Website Hosting on AWS with CI/CD Automation
+# Production Static Website Hosting on AWS with CI/CD Automation
 
 
 ## Project Overview
