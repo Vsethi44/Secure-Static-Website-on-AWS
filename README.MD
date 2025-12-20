@@ -8,6 +8,10 @@ The website is delivered globally through CloudFront, the S3 bucket remains priv
 
 ![Architecture Diagram](screenshots/Architecture%20Diagram.png)
 
+## How the Project Works
+
+The static website files are stored in a private Amazon S3 bucket and delivered to users through Amazon CloudFront for fast and secure access. Whenever code changes are pushed to GitHub, AWS CodePipeline automatically detects the changes and deploys the updated files to the S3 bucket, after which CloudFront serves the latest content to users.
+
 ## Tech Stack 
 
 Amazon S3 – Static website storage
