@@ -10,7 +10,19 @@ The website is delivered globally through CloudFront, the S3 bucket remains priv
 
 ## How the Project Works
 
-The static website files are stored in a private Amazon S3 bucket and delivered to users through Amazon CloudFront for fast and secure access. Whenever code changes are pushed to GitHub, AWS CodePipeline automatically detects the changes and deploys the updated files to the S3 bucket, after which CloudFront serves the latest content to users.
+1. The user accesses the website using the CloudFront distribution URL.
+
+2. Amazon CloudFront serves the content from the nearest edge location for fast and secure delivery.
+
+3. CloudFront securely retrieves static website files from a private Amazon S3 bucket using Origin Access Control (OAC).
+
+4. The source code is maintained in a GitHub repository.
+
+5. Whenever changes are pushed to GitHub, AWS CodePipeline automatically triggers the deployment process.
+
+6. CodePipeline deploys the updated files to the S3 bucket.
+
+7. CloudFront then serves the latest version of the website to users.
 
 ## Tech Stack 
 
